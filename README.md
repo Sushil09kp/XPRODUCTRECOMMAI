@@ -49,3 +49,6 @@ The app runs on http://localhost:3000.
 ```bash
 npm run build
 ```
+
+## Testing
+Crio's Cypress assessment is in the `assessment` folder and runs with `./run_assessment.sh`.
