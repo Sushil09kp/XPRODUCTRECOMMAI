@@ -1,3 +1,4 @@
+
 # Product Recommendation AI
 
 A React chatbot that suggests products (Jeans, T-Shirt, Laptop, Smartphone, Headphones) based on the user's budget. Replies come from predefined JSON files, and the user can give feedback at every stage of the conversation.
@@ -20,3 +21,31 @@ A React chatbot that suggests products (Jeans, T-Shirt, Laptop, Smartphone, Head
 React 18, React Router 6, Context API, plain CSS (CSS variables for theming), deployed on Vercel.
 
 ## Project structure
+
+```
+src/
+  aiData/        predefined JSON replies
+  context/       ChatContext.jsx: chat logic, localStorage, theme
+  components/    Layout, MessageItem, StarRating, FeedbackModal
+  pages/         ChatPage, History
+  assets/        icons and avatars
+```
+
+
+## How the chat works
+1. The user's text is matched against `sampleData.json` to find the product.
+2. The bot asks for a budget range and the app waits for input such as `500 - 1000`.
+3. The product plus the parsed range are matched against `sampleProductData.json` to return the recommendations.
+4. Anything that does not match gets the fallback reply.
+
+## Run locally
+```bash
+npm install
+npm start
+```
+The app runs on http://localhost:3000.
+
+## Build
+```bash
+npm run build
+```
